@@ -1,0 +1,13 @@
+{
+  "name": "paw-swing-admin-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Server-authoritative RBAC administration, moderation, and security backend for Paw Swing VR",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node security.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
